@@ -1,1 +1,3 @@
-Welcome to the masintolge wiki!
+Welcome to the neurotõlge wiki!
+
+Neurotõlge is the open-source platform created as a demo to popularize machine translation in Estonia. The aim of the project is to make setup of neural machine translation models convenient and create a connection between research groups and end-users. Also, the platform helps to collect crowd-source votes from end-users in comparison with Tilde and Google (Here can be your translator).
