@@ -1,3 +1,3 @@
 ```
-TODO Add details installation guide
+TODO Add detailed installation guide
 ```
